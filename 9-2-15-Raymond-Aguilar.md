@@ -5,4 +5,4 @@ How do we practice the behaviors of creativity?
 Create things and tinker with things to learn how to make it work and then create things with that.
 
 What is a specific process to creativity?
-You can think of a problem that hasn't been solved and then try to solve it using creativity and coming up with an idea. Using your imagination to come up with a solution.
+You can think of a problem that hasn't been solved and then try to solve it using creativity and coming up with an idea. Using your imagination to come up with a solution. Experimenting with different things.
