@@ -1,0 +1,3 @@
+Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why? 
+
+I believe that the expectations for problem solving are high because the problems in this class will be difficult and will require a lot of critical thinking and effort, because writing programs is not easy and sometimes you need to go through the steps of problem solving to find a solution.
